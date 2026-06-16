@@ -28,8 +28,7 @@ The data directory defaults to `~/.cortex/data/` and can be overridden with `COR
   "agent": {
     "name": "Cortex",
     "maxTurns": 50,
-    "streamOutput": true,
-    "enableReflection": true
+    "streamOutput": true
   },
   "router": {
     "enabled": false,
@@ -118,7 +117,6 @@ Never commit API keys or vault passphrases. Prefer environment variables, `corte
 | `agent.name` | Agent name used in system prompts and UI. |
 | `agent.maxTurns` | Maximum turns before a session auto-closes. |
 | `agent.streamOutput` | Enables token streaming in chat. |
-| `agent.enableReflection` | Enables post-turn self-assessment and reflection memory. |
 
 ## Model Router
 

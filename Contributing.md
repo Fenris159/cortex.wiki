@@ -56,6 +56,7 @@ Use conventional commits:
 ```text
 feat: add discord channel adapter
 fix: handle empty response from Ollama
+docs: update CLI reference for vault command
 chore: bump deno.json dependencies
 ```
 
